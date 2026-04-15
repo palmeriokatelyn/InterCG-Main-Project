@@ -1,0 +1,5 @@
+PLEASE READ DR HOGUE
+
+I made this GitHub, thought I had committed and pushed properly, and submitted it only to find out that not only did that commit that I had attempted to do broke, but that anything I tried to commit to that specific repository would not work as well. I think this was caused by file issues, so the only thing that I could do was make a new repository. I know that it is past the deadline now, but I would rather try and submit something than nothing at all. Please know that my intent was to have everything in by 11:59pm, but bugs got in the way. (It is now 2am as of writing this and I have been troubleshooting for the past two hours and I am braindead.)
+
+Thank you for (hopefully) understanding.
